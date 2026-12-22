@@ -1,0 +1,923 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻花豆传剧传媒_短剧制作发行机构_原创微短剧内容服务</title>
+<meta name="description" content="麻花豆传剧传媒是专注短剧制作与发行的品牌机构，提供原创微短剧策划、拍摄、后期与全网发行，作品覆盖都市情感与悬疑题材。">
+<meta name="keywords" content="麻花豆传剧传媒,短剧制作,微短剧发行,原创短剧,短剧传媒">
+<link rel="canonical" href="https://www.mahuadou-media.cn/">
+<meta property="og:title" content="麻花豆传剧传媒_短剧制作发行机构_原创微短剧内容服务">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "麻花豆传剧传媒",
+  "alternateName": "麻花豆传剧传媒（短剧制作发行机构）",
+  "url": "https://www.mahuadou-media.cn/",
+  "description": "麻花豆传剧传媒专注原创微短剧策划、拍摄制作与全网发行，累计出品短剧作品百余部。",
+  "foundingDate": "2019-05-16",
+  "areaServed": "中国大陆",
+  "knowsAbout": ["短剧制作", "微短剧发行", "短剧剧本策划", "竖屏短剧拍摄"],
+  "email": "contact@mahuadou-media.cn",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressRegion": "浙江省",
+    "addressLocality": "杭州市",
+    "streetAddress": "西湖区文创大厦 12 层"
+  },
+  "sameAs": ["https://www.mahuadou-media.cn/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#0f5c6b;
+  --brand-2:#12818f;
+  --brand-3:#1f9cae;
+  --accent:#e2603a;
+  --accent-soft:#fdece6;
+  --ink:#1c2226;
+  --ink-2:#3c464d;
+  --ink-3:#6b767d;
+  --line:#dbe4e7;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,92,107,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+ul{padding-left:1.1rem}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.15rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-row{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.16rem;color:var(--brand);letter-spacing:.02em;white-space:nowrap}
+.logo-mark{
+  width:34px;height:34px;flex:0 0 34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand-3),var(--brand));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .8rem;border-radius:9px;font-size:.9rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.4rem;
+}
+.nav-toggle:hover{background:var(--brand-2)}
+.main-nav{display:none;width:100%}
+.main-nav.open{display:block;padding-bottom:.9rem}
+.main-nav ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.15rem}
+.main-nav a{
+  display:block;padding:.6rem .7rem;border-radius:9px;color:var(--ink-2);
+  font-size:.96rem;font-weight:600;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand)}
+.main-nav a.active{color:var(--brand);background:#e7f4f6}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0b3f49 0%,#0f5c6b 45%,#12788a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(46vw 46vw at 82% 12%,rgba(226,96,58,.30),transparent 62%),
+    radial-gradient(38vw 38vw at 8% 88%,rgba(31,156,174,.38),transparent 60%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;padding:3.2rem 0 3.4rem;display:grid;gap:1.8rem}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.14em;
+  text-transform:uppercase;color:#bfe6ec;border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .8rem;border-radius:999px;
+}
+.hero h1{font-size:1.85rem;margin:.9rem 0 .7rem;letter-spacing:.01em}
+.hero h1 span{color:#ffd7c9}
+.hero p.lead{color:#d6eef2;font-size:1.02rem;max-width:62ch;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:10px;
+  padding:.72rem 1.35rem;font-weight:700;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 22px rgba(226,96,58,.28)}
+.btn-primary:hover{background:#c94f2b;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.6rem}
+.stat{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:.85rem 1rem}
+.stat b{display:block;font-size:1.45rem;color:#fff;line-height:1.2}
+.stat span{font-size:.82rem;color:#bfe0e6}
+
+/* ---------- Sections ---------- */
+section{padding:3rem 0}
+.section-head{max-width:70ch;margin-bottom:1.6rem}
+.section-head .kicker{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}
+.section-head h2{font-size:1.5rem;color:var(--brand);margin:.35rem 0 .5rem}
+.section-head p{color:var(--ink-3);margin:0}
+.alt{background:#fff}
+
+/* ---------- Cards grid ---------- */
+.grid{display:grid;gap:1.1rem;grid-template-columns:1fr}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b7d6dc}
+.card figure{margin:0;aspect-ratio:16/10;overflow:hidden;background:#e8f1f3}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.06)}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.06em;
+  color:var(--brand);background:#e6f3f5;border-radius:6px;padding:.15rem .55rem;
+}
+.card h3{font-size:1.05rem;margin:0}
+.card p{font-size:.9rem;color:var(--ink-3);margin:0}
+.card-foot{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;font-size:.83rem;color:var(--ink-3)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;background:#f2f7f8;border:1px solid var(--line);
+  color:var(--ink-2);border-radius:999px;padding:.28rem .62rem;font-size:.8rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.icon-btn:hover{background:#e2f1f4;color:var(--brand)}
+.icon-btn.liked{background:var(--accent-soft);border-color:#f4b7a2;color:var(--accent);font-weight:700}
+.icon-btn.saved{background:#e6f3f5;border-color:#a9d3da;color:var(--brand);font-weight:700}
+
+/* ---------- Filter bar ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.85rem 1rem;
+}
+.search-box{display:flex;flex:1 1 220px;gap:.5rem}
+.search-box input{
+  flex:1;min-width:0;border:1px solid var(--line);border-radius:9px;padding:.55rem .8rem;
+  font-size:.92rem;color:var(--ink);background:#fbfdfd;
+}
+.search-box input:focus{border-color:var(--brand-3);background:#fff}
+.search-btn{
+  border:0;border-radius:9px;background:var(--brand);color:#fff;font-weight:700;
+  padding:.55rem 1.1rem;cursor:pointer;font-size:.9rem;
+}
+.search-btn:hover{background:var(--brand-2)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#f6fafb;color:var(--ink-2);
+  border-radius:999px;padding:.32rem .85rem;font-size:.83rem;cursor:pointer;font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.85rem;color:var(--ink-3);margin:0 0 1rem}
+.empty-note{display:none;padding:1.4rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ---------- Split feature ---------- */
+.split{display:grid;gap:1.5rem;grid-template-columns:1fr;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.feature-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.85rem}
+.feature-list li{display:flex;gap:.7rem;padding:.8rem .9rem;background:#fff;border:1px solid var(--line);border-radius:12px}
+.feature-list .num{
+  flex:0 0 30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand-3),var(--brand));
+  color:#fff;font-weight:800;display:grid;place-items:center;font-size:.88rem;
+}
+.feature-list strong{display:block;color:var(--ink);font-size:.96rem}
+.feature-list span{font-size:.88rem;color:var(--ink-3)}
+
+/* ---------- Timeline ---------- */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-3),#d7e6e9)}
+.timeline li{position:relative;padding:0 0 1.4rem 2rem}
+.timeline li::before{
+  content:"";position:absolute;left:.15rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-3);
+}
+.timeline h4{margin:0 0 .2rem;font-size:1rem;color:var(--brand)}
+.timeline time{font-size:.8rem;font-weight:700;color:var(--accent)}
+.timeline p{margin:.25rem 0 0;font-size:.9rem;color:var(--ink-3)}
+
+/* ---------- Numbers strip ---------- */
+.numbers{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+.number-card{background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand-3);border-radius:12px;padding:1rem 1.05rem}
+.number-card b{display:block;font-size:1.6rem;color:var(--brand);line-height:1.2}
+.number-card span{font-size:.86rem;color:var(--ink-3)}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:.95rem 1.05rem;cursor:pointer;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f5fbfc;color:var(--brand)}
+.faq-q .mark{color:var(--accent);font-size:1.1rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q{background:#f0f8f9;color:var(--brand)}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.05rem 1rem;font-size:.92rem;color:var(--ink-2);border-top:1px dashed var(--line)}
+.faq-item.open .faq-a{display:block;padding-top:.85rem}
+
+/* ---------- Contact / CTA ---------- */
+.cta{
+  background:linear-gradient(120deg,#0f5c6b,#14808f);color:#fff;border-radius:18px;
+  padding:2rem 1.4rem;display:grid;gap:1.2rem;box-shadow:var(--shadow);
+}
+.cta h2{color:#fff;font-size:1.4rem;margin:0}
+.cta p{color:#d3ecf0;margin:.4rem 0 0;font-size:.95rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.contact-list{list-style:none;padding:0;margin:0;display:grid;gap:.55rem;font-size:.92rem;color:#e3f4f7}
+.contact-list strong{color:#fff}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#0b3c45;color:#c6e2e7;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.5rem;grid-template-columns:1fr}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#c6e2e7;font-size:.9rem}
+.site-footer a:hover{color:#ffd7c9}
+.site-footer .brand-line{font-weight:800;color:#fff;font-size:1.05rem;margin-bottom:.6rem}
+.copyright{
+  margin-top:1.8rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.14);
+  font-size:.82rem;color:#9dc3ca;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ---------- Floating ---------- */
+.to-top{
+  position:fixed;right:1rem;bottom:1.1rem;z-index:70;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(15,92,107,.35);opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .25s,transform .25s,visibility .25s,background .2s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--accent)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,26px);
+  background:#12262b;color:#fff;padding:.65rem 1.15rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);opacity:0;visibility:hidden;z-index:90;
+  transition:opacity .25s,transform .25s,visibility .25s;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ---------- Modal ---------- */
+.modal{
+  position:fixed;inset:0;z-index:100;display:none;place-items:center;padding:1.1rem;
+  background:rgba(8,32,38,.62);backdrop-filter:blur(3px);
+}
+.modal.open{display:grid}
+.modal-panel{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;max-height:86vh;overflow:auto;
+  padding:1.4rem 1.3rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal-panel h3{color:var(--brand);font-size:1.15rem;margin:0 0 .5rem}
+.modal-panel p{font-size:.92rem;color:var(--ink-2);margin:.4rem 0}
+.modal-close{
+  float:right;background:#f1f6f7;border:1px solid var(--line);border-radius:50%;
+  width:32px;height:32px;cursor:pointer;color:var(--ink-2);font-size:1rem;line-height:1;
+}
+.modal-close:hover{background:var(--accent-soft);color:var(--accent)}
+.modal-form{display:grid;gap:.7rem;margin-top:.9rem}
+.modal-form input,.modal-form textarea{
+  width:100%;border:1px solid var(--line);border-radius:9px;padding:.6rem .75rem;font-size:.92rem;
+  font-family:inherit;background:#fbfdfd;
+}
+.modal-form textarea{min-height:92px;resize:vertical}
+.modal-form input:focus,.modal-form textarea:focus{border-color:var(--brand-3);background:#fff}
+
+/* ---------- Responsive ---------- */
+@media (min-width:640px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .hero-stats{grid-template-columns:repeat(4,1fr)}
+  .hero h1{font-size:2.2rem}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .numbers{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:768px){
+  section{padding:3.8rem 0}
+  .section-head h2{font-size:1.75rem}
+  .split{grid-template-columns:1.05fr 1fr;gap:2.2rem}
+  .hero-inner{padding:4.4rem 0 4.6rem;grid-template-columns:1.15fr .85fr;align-items:center}
+  .hero h1{font-size:2.5rem}
+  .cta{padding:2.4rem 2.2rem;grid-template-columns:1.2fr .8fr;align-items:center}
+}
+@media (min-width:1024px){
+  .nav-toggle{display:none}
+  .main-nav{display:block!important;width:auto;margin-left:auto;padding-bottom:0}
+  .main-nav ul{flex-direction:row;gap:.15rem;align-items:center}
+  .main-nav a{padding:.55rem .85rem}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .hero h1{font-size:2.85rem}
+  .footer-grid{grid-template-columns:repeat(4,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap head-row">
+    <a class="logo" href="#top" aria-label="麻花豆传剧传媒 首页">
+      <span class="logo-mark" aria-hidden="true">麻</span>
+      麻花豆传剧传媒
+    </a>
+    <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="mainNav">
+      ☰ 菜单
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#studio">品牌简介</a></li>
+        <li><a href="#works">短剧作品</a></li>
+        <li><a href="#craft">制作流程</a></li>
+        <li><a href="#facts">数据见证</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">合作联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="eyebrow">短剧制作 · 微短剧发行 · 原创内容</span>
+      <h1>麻花豆传剧传媒：把每一分钟的<span>好故事</span>拍到位</h1>
+      <p class="lead">麻花豆传剧传媒是一家以原创微短剧为核心的传媒机构，业务覆盖剧本开发、短剧拍摄制作、后期包装与全网发行。我们相信短剧不是碎片化的消遣，而是节奏精密、情绪饱满的叙事艺术。从一部三分钟的样片到一季上百集的连载内容，麻花豆传剧传媒坚持用完整的工业流程，为平台、品牌与观众交付稳定的内容品质。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">查看短剧作品</a>
+        <a class="btn btn-ghost" href="#contact">洽谈短剧合作</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>118+</b><span>累计出品短剧</span></div>
+        <div class="stat"><b>42</b><span>合作内容平台</span></div>
+        <div class="stat"><b>3.6亿</b><span>短剧累计播放</span></div>
+        <div class="stat"><b>7年</b><span>短剧行业深耕</span></div>
+      </div>
+    </div>
+    <div>
+      <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="麻花豆传剧传媒短剧拍摄现场，摄像机与剧组人员协作完成镜头录制" width="900" height="600" loading="lazy">
+    </div>
+  </div>
+</div>
+
+<main>
+
+<section id="studio" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Brand Profile</span>
+      <h2>麻花豆传剧传媒是谁</h2>
+      <p>一家把短剧当作长线生意来经营的传媒公司</p>
+    </div>
+    <div class="split">
+      <div>
+        <p>麻花豆传剧传媒成立于 2019 年，最初只是一支五人小组，承接平台定制短剧的单集剧本与分镜。随着竖屏短剧市场迅速扩张，团队逐步补齐拍摄、后期、法务与发行能力，形成了今天的完整短剧生产体系。公司总部位于杭州，在北京与成都设有内容筹备组，长期合作的编剧、导演、演员与后期团队超过三百人。</p>
+        <p>在麻花豆传剧传媒的理解里，短剧的竞争力不在时长，而在“每一秒都要有推进”。我们把一部短剧拆解为题材定位、人设钩子、情绪曲线、付费卡点与长尾二次剪辑五个模块，每个模块都有明确的检验标准。这样的方法让公司在都市情感、悬疑逆转、职场成长与轻喜甜宠四条主线上都保持了稳定的产出节奏。</p>
+        <p>麻花豆传剧传媒同时承接品牌微短剧与企业定制剧业务，帮助消费品牌以短剧形式完成产品故事的传播。我们不做一次性的流量投放，而是把短剧当作可持续运营的内容资产：上线前完成合规与价值导向审核，上线后跟踪完播率、追更率与转化路径，为客户的下一部短剧提供真实的数据依据。</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=70" alt="麻花豆传剧传媒内容团队在会议室讨论微短剧剧本结构与选题方向" width="900" height="620" loading="lazy">
+    </div>
+    <ul class="feature-list" style="grid-template-columns:1fr;margin-top:1.9rem">
+      <li><span class="num">01</span><span><strong>原创优先的内容观</strong><span>麻花豆传剧传媒的每一个项目都从原创剧本开始，拒绝粗制滥造的拼接式改编，确保人物动机与情节逻辑经得起观众推敲。</span></span></li>
+      <li><span class="num">02</span><span><strong>可复用的工业化流程</strong><span>从选角通告到杀青交付，短剧制作环节全部标准化，单集平均拍摄周期压缩到合理区间，同时保持画面与剪辑水准。</span></span></li>
+      <li><span class="num">03</span><span><strong>全网发行与长尾运营</strong><span>麻花豆传剧传媒与四十余家内容平台保持合作，短剧上线后同步完成切片分发与账号矩阵运营，延长作品生命周期。</span></span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="works">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Selected Works</span>
+      <h2>麻花豆传剧传媒短剧作品库</h2>
+      <p>按题材筛选或搜索关键词，快速找到你感兴趣的短剧项目</p>
+    </div>
+
+    <div class="toolbar" role="search">
+      <div class="search-box">
+        <label for="workSearch" class="sr-only" style="position:absolute;left:-9999px">搜索短剧作品</label>
+        <input id="workSearch" type="search" placeholder="输入短剧名称、题材或关键词，如“都市”“悬疑”">
+        <button class="search-btn" type="button" id="searchBtn">搜索</button>
+      </div>
+      <div class="chips" id="chips" role="tablist" aria-label="按题材筛选短剧作品">
+        <button class="chip active" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="都市情感">都市情感</button>
+        <button class="chip" type="button" data-filter="悬疑逆转">悬疑逆转</button>
+        <button class="chip" type="button" data-filter="职场成长">职场成长</button>
+        <button class="chip" type="button" data-filter="轻喜甜宠">轻喜甜宠</button>
+        <button class="chip" type="button" data-filter="品牌定制">品牌定制</button>
+      </div>
+    </div>
+    <p class="result-note" id="resultNote">当前展示全部 6 部代表作品</p>
+
+    <div class="grid" id="workGrid">
+
+      <article class="card" data-cat="都市情感" data-title="晚风里的第七通电话">
+        <figure><img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=800&q=70" alt="短剧《晚风里的第七通电话》都市情感题材剧照，夜晚街头对话场景" width="800" height="500" loading="lazy"></figure>
+        <div class="card-body">
+          <span class="tag">都市情感</span>
+          <h3>晚风里的第七通电话</h3>
+          <p>麻花豆传剧传媒出品的都市情感短剧，讲述一对重逢的旧友在七天里重新认识彼此。全剧 60 集，主打细腻台词与城市夜景色调。</p>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" data-count="1286">♥ 1286</button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="悬疑逆转" data-title="门牌号为九的背后">
+        <figure><img src="https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=800&q=70" alt="短剧《门牌号为九的背后》悬疑逆转题材剧照，幽暗走廊与门牌特写" width="800" height="500" loading="lazy"></figure>
+        <div class="card-body">
+          <span class="tag">悬疑逆转</span>
+          <h3>门牌号为九的背后</h3>
+          <p>悬疑逆转题材短剧，以单元案件串联主线，每五集一个小高潮。麻花豆传剧传媒在剪辑节奏上采用双线交叉结构，强化反转体验。</p>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" data-count="974">♥ 974</button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="职场成长" data-title="加班到凌晨的方案组长">
+        <figure><img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=70" alt="短剧《加班到凌晨的方案组长》职场成长题材剧照，办公室加班场景" width="800" height="500" loading="lazy"></figure>
+        <div class="card-body">
+          <span class="tag">职场成长</span>
+          <h3>加班到凌晨的方案组长</h3>
+          <p>以职场新人成长为线索的短剧作品，刻画团队协作与自我突破。麻花豆传剧传媒为该剧搭建了真实办公室实景，强化代入感。</p>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" data-count="815">♥ 815</button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="轻喜甜宠" data-title="隔壁烘焙店的第二份笑容">
+        <figure><img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=800&q=70" alt="短剧《隔壁烘焙店的第二份笑容》轻喜甜宠题材剧照，温馨烘焙店柜台" width="800" height="500" loading="lazy"></figure>
+        <div class="card-body">
+          <span class="tag">轻喜甜宠</span>
+          <h3>隔壁烘焙店的第二份笑容</h3>
+          <p>轻喜甜宠方向的短剧，拍摄于真实街区烘焙店，用生活流细节替代夸张桥段。麻花豆传剧传媒团队以自然表演为第一准则。</p>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" data-count="1423">♥ 1423</button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="品牌定制" data-title="一杯茶的三十分之一秒">
+        <figure><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=70" alt="品牌定制短剧《一杯茶的三十分之一秒》剧照，茶叶冲泡瞬间特写" width="800" height="500" loading="lazy"></figure>
+        <div class="card-body">
+          <span class="tag">品牌定制</span>
+          <h3>一杯茶的三十分之一秒</h3>
+          <p>麻花豆传剧传媒为茶饮品牌打造的定制微短剧，将产品工艺融入人物情感线，兼顾品牌叙事与观众追更体验。</p>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" data-count="658">♥ 658</button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="都市情感" data-title="返乡列车上的四人约定">
+        <figure><img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=800&q=70" alt="短剧《返乡列车上的四人约定》剧照，列车车厢内四人对话场面" width="800" height="500" loading="lazy"></figure>
+        <div class="card-body">
+          <span class="tag">都市情感</span>
+          <h3>返乡列车上的四人约定</h3>
+          <p>一车厢、四段人生，麻花豆传剧传媒用有限场景完成的情感短剧。剧本结构紧凑，被观众评价为“适合一口气看完”。</p>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" data-count="1105">♥ 1105</button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <p class="empty-note" id="emptyNote">没有找到匹配的短剧作品，试试更换题材标签或缩短搜索关键词。</p>
+  </div>
+</section>
+
+<section id="craft" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Production Craft</span>
+      <h2>麻花豆传剧传媒的短剧制作流程</h2>
+      <p>五个环节环环相扣，让一部短剧从想法走到上线</p>
+    </div>
+    <div class="split">
+      <img src="https://images.unsplash.com/photo-1579965342575-16428a7c8881?auto=format&fit=crop&w=900&q=70" alt="麻花豆传剧传媒后期团队在剪辑台前为短剧素材添加配乐与字幕" width="900" height="620" loading="lazy">
+      <div>
+        <p>短剧的成败往往在开机之前就已经决定。麻花豆传剧传媒把前期策划视为整个项目的重心：题材是否具备明确受众、前三集能否建立钩子、付费节点是否自然，都会在开机前形成书面判断。只有当策划案通过内部评审，团队才会进入选角与档期排布。</p>
+        <p>拍摄阶段，麻花豆传剧传媒采用双机位为主、移动辅机的配置，配合紧凑的通告表。每场戏拍摄前完成现场走位，减少无效镜头，让演员保持连续的情绪状态。后期环节则由固定团队负责，字幕、音效与调色标准统一，使同一部短剧的每一集都保持一致的观感与节奏。</p>
+        <ul class="feature-list">
+          <li><span class="num">1</span><span><strong>选题与剧本开发</strong><span>建立题材库与人物模板，输出完整分集大纲与付费卡点设计。</span></span></li>
+          <li><span class="num">2</span><span><strong>选角与实景筹备</strong><span>按人物气质匹配演员，优先采用真实场景降低观众戏感。</span></span></li>
+          <li><span class="num">3</span><span><strong>集中拍摄</strong><span>标准化通告与场记管理，提升单日有效镜头产出。</span></span></li>
+          <li><span class="num">4</span><span><strong>后期与审核</strong><span>统一调色与声音标准，并完成内容合规与价值导向复核。</span></span></li>
+          <li><span class="num">5</span><span><strong>上线与发行</strong><span>多平台同步上线，配套切片物料与账号矩阵长尾分发。</span></span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="facts">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Numbers & Milestones</span>
+      <h2>数据见证麻花豆传剧传媒的成长</h2>
+      <p>用可核验的产出衡量短剧业务，而不是用口号</p>
+    </div>
+    <div class="numbers">
+      <div class="number-card"><b>118+</b><span>已上线短剧作品，覆盖四大主力题材与品牌定制线</span></div>
+      <div class="number-card"><b>42</b><span>长期合作的平台与发行渠道，支持多渠道同步上线</span></div>
+      <div class="number-card"><b>3.6亿</b><span>短剧累计播放量，含正片与切片分发口径</span></div>
+      <div class="number-card"><b>300+</b><span>签约或长期合作的编剧、演员与后期人员</span></div>
+      <div class="number-card"><b>92%</b><span>项目按时交付率，依托标准化制作流程保障</span></div>
+      <div class="number-card"><b>4.7分</b><span>观众口碑平均评分（满分 5 分）</span></div>
+    </div>
+    <ol class="timeline" style="margin-top:2rem">
+      <li>
+        <time>2019</time>
+        <h4>麻花豆传剧传媒成立</h4>
+        <p>五人团队起步，承接平台定制短剧的单集剧本与分镜外包，完成首批三十余集内容交付。</p>
+      </li>
+      <li>
+        <time>2021</time>
+        <h4>组建自有拍摄与后期团队</h4>
+        <p>在杭州建立固定拍摄基地与后期剪辑组，实现从策划到成片的全流程自主可控。</p>
+      </li>
+      <li>
+        <time>2023</time>
+        <h4>开启全网发行与账号矩阵运营</h4>
+        <p>麻花豆传剧传媒与四十余家内容平台建立合作，短剧作品同步进入多端分发体系。</p>
+      </li>
+      <li>
+        <time>2025</time>
+        <h4>设立品牌定制短剧业务线</h4>
+        <p>为茶饮、家居与出行品牌交付定制微短剧，探索内容与商业传播的双赢路径。</p>
+      </li>
+      <li>
+        <time>2026</time>
+        <h4>年度片单扩容至四十部</h4>
+        <p>麻花豆传剧传媒公布本年度短剧片单，重点投入悬疑逆转与都市情感两条主线。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="news" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Newsroom</span>
+      <h2>麻花豆传剧传媒动态资讯</h2>
+      <p>片单发布、行业观察与制作手记</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <figure><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=70" alt="麻花豆传剧传媒年度短剧片单发布会现场，主创人员在台上介绍项目" width="800" height="500" loading="lazy"></figure>
+        <div class="card-body">
+          <span class="tag">片单发布</span>
+          <h3>麻花豆传剧传媒公布年度短剧片单</h3>
+          <p>本年度片单包含都市情感、悬疑逆转与轻喜甜宠三类共四十部短剧，其中六部为原创剧本孵化项目，预计分四个季度陆续上线。</p>
+        </div>
+      </article>
+      <article class="card">
+        <figure><img src="https://images.unsplash.com/photo-1590650153855-d9e808231d41?auto=format&fit=crop&w=800&q=70" alt="短剧行业观察相关配图，移动端竖屏观看短剧的画面" width="800" height="500" loading="lazy"></figure>
+        <div class="card-body">
+          <span class="tag">行业观察</span>
+          <h3>竖屏短剧的叙事节拍正在被重写</h3>
+          <p>麻花豆传剧传媒内容中心观察到，观众对前三集节奏的要求持续提高，情绪密度与信息效率成为决定完播率的关键变量。</p>
+        </div>
+      </article>
+      <article class="card">
+        <figure><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="短剧拍摄现场灯光调试，麻花豆传剧传媒摄影组调整布光" width="800" height="500" loading="lazy"></figure>
+        <div class="card-body">
+          <span class="tag">制作手记</span>
+          <h3>一部悬疑短剧的剪辑复盘</h3>
+          <p>从初剪到定剪，麻花豆传剧传媒后期组为《门牌号为九的背后》重排了三次反转位置，让每个付费卡点都落在情绪最高处。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">FAQ</span>
+      <h2>关于麻花豆传剧传媒的常见问答</h2>
+      <p>合作前最常被问到的几个问题</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button">麻花豆传剧传媒主要承接哪些短剧业务？<span class="mark">＋</span></button>
+        <div class="faq-a">麻花豆传剧传媒的业务分为三条线：一是原创微短剧的自有出品与平台发行；二是为内容平台提供定制短剧的承制服务；三是品牌定制微短剧，将品牌信息融入剧情叙事。三条线共享同一套制作与审核流程。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">一部短剧从立项到上线通常需要多久？<span class="mark">＋</span></button>
+        <div class="faq-a">在剧本大纲确认的前提下，麻花豆传剧传媒的标准项目周期约为六至九周，包含两周前期开发、一周半集中拍摄与两到三周后期制作，另预留平台审核与排期时间。若采用已成熟题材模板，周期可进一步压缩。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">如何参与麻花豆传剧传媒的演员或编剧招募？<span class="mark">＋</span></button>
+        <div class="faq-a">麻花豆传剧传媒常年开放演员与编剧的线上投递通道，可在本页“合作联系”区域提交基本信息与代表作品链接。内容中心会在收到资料后的十个工作日内完成初筛，并通过邮件反馈结果。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">短剧内容如何保证合规与价值导向？<span class="mark">＋</span></button>
+        <div class="faq-a">麻花豆传剧传媒在剧本阶段即设立内容审读环节，对情节设定、人物关系与价值取向进行逐集复核；成片后再由法务与内容双重审核，确保上线版本符合平台规范与公开播出要求。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">品牌定制短剧能拿到哪些数据反馈？<span class="mark">＋</span></button>
+        <div class="faq-a">麻花豆传剧传媒会提供上线后的完播率、追更率、评论情绪与话题热度等基础数据报告，并结合切片分发的表现给出下一轮内容优化建议，帮助品牌把短剧作为长期内容资产运营。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="alt">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>与麻花豆传剧传媒一起做下一部短剧</h2>
+        <p>无论你是内容平台的项目负责人、品牌方的传播团队，还是希望被看见的编剧与演员，都欢迎把想法带给麻花豆传剧传媒。我们会用一份清晰的方案，回应你的每一次沟通。</p>
+        <div class="cta-actions" style="margin-top:1.1rem">
+          <button class="btn btn-primary" type="button" id="openModal">提交短剧合作意向</button>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享本页</button>
+        </div>
+      </div>
+      <ul class="contact-list">
+        <li><strong>合作邮箱：</strong>contact@mahuadou-media.cn</li>
+        <li><strong>项目专线：</strong>0571-8800 6612</li>
+        <li><strong>公司地址：</strong>浙江省杭州市西湖区文创大厦 12 层</li>
+        <li><strong>工作时间：</strong>周一至周五 09:30 – 18:30</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-line">麻花豆传剧传媒</div>
+        <p style="font-size:.88rem;margin:0;color:#aecdD4">原创微短剧的策划者、拍摄者与发行者。用完整工业流程，交付值得追更的短剧内容。</p>
+      </div>
+      <div>
+        <h4>短剧业务</h4>
+        <ul>
+          <li><a href="#works">原创短剧出品</a></li>
+          <li><a href="#works">平台定制承制</a></li>
+          <li><a href="#works">品牌定制微短剧</a></li>
+          <li><a href="#craft">短剧制作流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解我们</h4>
+        <ul>
+          <li><a href="#studio">麻花豆传剧传媒简介</a></li>
+          <li><a href="#facts">数据与里程碑</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容声明</h4>
+        <ul>
+          <li>本站作品信息为麻花豆传剧传媒项目展示</li>
+          <li>短剧题材与剧情走向以实际上线为准</li>
+          <li>合作请以邮件或专线沟通为准</li>
+          <li>页面更新日期：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 麻花豆传剧传媒 版权所有</span>
+      <span>短剧制作 · 微短剧发行 · 原创短剧内容服务</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提交短剧合作意向</h3>
+    <p>请填写以下信息，麻花豆传剧传媒的项目对接人会在两个工作日内回复。</p>
+    <form class="modal-form" id="modalForm">
+      <label style="position:absolute;left:-9999px" for="mName">联系人</label>
+      <input id="mName" type="text" placeholder="您的称呼" required>
+      <label style="position:absolute;left:-9999px" for="mMail">联系邮箱</label>
+      <input id="mMail" type="email" placeholder="联系邮箱" required>
+      <label style="position:absolute;left:-9999px" for="mDesc">需求说明</label>
+      <textarea id="mDesc" placeholder="简要说明短剧题材方向、体量与合作方式" required></textarea>
+      <button class="btn btn-primary" type="submit">提交意向</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth < 1024){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = ['studio','works','craft','facts','news','faq','contact'].map(function(id){
+    return document.getElementById(id);
+  }).filter(Boolean);
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  function highlight(){
+    var pos = window.scrollY + 120, current = '';
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索与标签筛选 ---------- */
+  var workGrid = document.getElementById('workGrid');
+  var cards = Array.prototype.slice.call(workGrid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var searchInput = document.getElementById('workSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchKw = (kw === '') || title.toLowerCase().indexOf(kw) > -1;
+      var ok = matchCat && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultNote.textContent = shown > 0
+      ? '当前展示 ' + shown + ' 部短剧作品' + (activeFilter !== 'all' ? '（题材：' + activeFilter + '）' : '')
+      : '没有符合条件的短剧作品';
+    emptyNote.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  workGrid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var n = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      if(likeBtn.classList.toggle('liked')){
+        n = n + 1;
+        showToast('已为这部短剧点赞');
+      }else{
+        n = Math.max(0, n - 1);
+        showToast('已取消点赞');
+      }
+      likeBtn.setAttribute('data-count', n);
+      likeBtn.textContent = '♥ ' + n;
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      if(saveBtn.classList.toggle('saved')){
+        saveBtn.textContent = '★ 已收藏';
+        showToast('已收藏这部短剧，稍后可在作品库查看');
+      }else{
+        saveBtn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }
+    }
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('#faqList .faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      btn.parentElement.classList.toggle('open');
+    });
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var modal = document.getElementById('modal');
+  var openModal = document.getElementById('openModal');
+  var modalClose = document.getElementById('modalClose');
+  var modalForm = document.getElementById('modalForm');
+  function closeModal(){ modal.classList.remove('open'); }
+  openModal.addEventListener('click', function(){ modal.classList.add('open'); });
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  modalForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    modalForm.reset();
+    showToast('意向已提交，麻花豆传剧传媒将尽快与您联系');
+  });
+
+  /* ---------- 分享 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可分享给同事');
+      }).catch(function(){
+        showToast('分享链接：' + url);
+      });
+    }else{
+      showToast('请复制地址栏链接进行分享');
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- 滚动事件 ---------- */
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function(){
+      highlight();
+      toTop.classList.toggle('show', window.scrollY > 420);
+      ticking = false;
+    });
+  }, { passive: true });
+
+  highlight();
+})();
+</script>
+</body>
+</html>
