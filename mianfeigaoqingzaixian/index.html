@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费高清在线看中文版_免会员高清片源_在线观看流畅体验</title>
+<meta name="description" content="免费高清在线看中文版，汇集免会员高清片源与中文字幕影视内容，支持多端流畅在线观看，提供清晰画质、稳定播放与贴心体验。">
+<meta name="keywords" content="免费高清在线看中文版,免会员高清片源,中文字幕在线观看,高清在线看,免费在线影视">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.gkzxf.com/">
+<style>
+:root{
+  --main:#1c6fd4;
+  --main-dark:#11498f;
+  --accent:#f2a52c;
+  --bg:#f4f7fb;
+  --surface:#ffffff;
+  --text:#1b2433;
+  --muted:#5c6b82;
+  --line:#e2e8f2;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,50,100,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:92%;max-width:1180px;margin:0 auto}
+h1,h2,h3{line-height:1.35;font-weight:700}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);margin-bottom:.6em}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{color:var(--muted)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.08rem;color:var(--main-dark);letter-spacing:.5px}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--main),#39a0f5);
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(28,111,212,.35);
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.1rem;color:var(--main-dark);cursor:pointer;
+}
+.nav ul{display:flex;gap:.3rem;align-items:center}
+.nav a{
+  padding:.5rem .85rem;border-radius:10px;font-size:.94rem;color:var(--muted);
+  transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:#eaf2fd;color:var(--main-dark)}
+.nav a.active{background:var(--main);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 500px at 80% -20%,#d8e9ff 0%,transparent 60%),
+             linear-gradient(160deg,#eef5ff 0%,#f7fbff 55%,#ffffff 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.75rem,4.4vw,2.9rem);color:var(--main-dark);margin-bottom:1rem}
+.hero h1 span{color:var(--main)}
+.hero-lead{font-size:1.03rem;max-width:34em;margin-bottom:1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--main);color:#fff;box-shadow:0 10px 24px rgba(28,111,212,.3)}
+.btn-primary:hover{background:var(--main-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--main-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--main);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem}
+.stat strong{display:block;font-size:1.5rem;color:var(--main-dark)}
+.stat span{font-size:.84rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-card{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(20,60,120,.18);
+  background:#fff;border:1px solid var(--line);
+}
+.hero-card img{aspect-ratio:16/10;object-fit:cover}
+.hero-badge{
+  position:absolute;bottom:-14px;left:20px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.7rem 1rem;display:flex;align-items:center;gap:.6rem;
+  box-shadow:var(--shadow);font-size:.86rem;font-weight:600;color:var(--main-dark);
+}
+.pulse{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.2);animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 4px rgba(34,197,94,.2)}50%{box-shadow:0 0 0 8px rgba(34,197,94,0)}}
+
+/* section base */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.section-head{max-width:62ch;margin-bottom:2rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.14em;
+  color:var(--main);background:#e8f1fe;padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head p{margin-top:.5rem}
+.alt-bg{background:var(--surface)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--muted);cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--main);color:var(--main-dark)}
+.chip.active{background:var(--main);color:#fff;border-color:var(--main)}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;margin-left:auto;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .4rem .35rem 1rem;
+}
+.search-box input{border:none;outline:none;font-size:.9rem;width:11rem;background:transparent;color:var(--text)}
+.search-box button{
+  border:none;background:var(--main);color:#fff;border-radius:999px;
+  padding:.4rem .9rem;font-size:.85rem;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--main-dark)}
+.search-tip{font-size:.85rem;color:var(--accent);min-height:1.4em;margin-bottom:1rem;font-weight:600}
+
+/* card grid */
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.6rem)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(20,60,120,.14);border-color:#c9dcf8}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/9;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(17,73,143,.86);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;font-weight:600;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{color:var(--main-dark)}
+.card-body p{font-size:.92rem;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.82rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.6rem}
+.card-actions{display:flex;gap:.5rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  font-size:.78rem;padding:.3rem .7rem;cursor:pointer;color:var(--muted);
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--main);color:var(--main-dark)}
+.mini-btn.liked{background:#ffe9ef;border-color:#ffb3c6;color:#d6316a}
+.mini-btn.saved{background:#fff5e2;border-color:#f5cc85;color:#b4761a}
+
+/* feature list */
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;transition:transform .25s,border-color .25s;
+}
+.feature:hover{transform:translateY(-4px);border-color:#c9dcf8}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:#e8f1fe;color:var(--main);font-size:1.2rem;margin-bottom:.8rem;
+}
+.feature h3{font-size:1rem;margin-bottom:.35rem;color:var(--main-dark)}
+.feature p{font-size:.9rem}
+
+/* article / prose */
+.prose-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:clamp(1.4rem,3vw,2.6rem)}
+.article-block{border-bottom:1px solid var(--line);padding-bottom:1.4rem;margin-bottom:1.4rem}
+.article-block:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+.article-block h3{color:var(--main-dark);margin-bottom:.5rem}
+.article-block p+p{margin-top:.7rem}
+.side-panel{
+  background:linear-gradient(160deg,#123a6b,#1c6fd4);color:#fff;border-radius:18px;
+  padding:1.5rem;box-shadow:0 18px 40px rgba(20,60,120,.2);position:sticky;top:96px;
+}
+.side-panel h3{color:#fff;margin-bottom:.8rem}
+.side-panel p{color:rgba(255,255,255,.86);font-size:.92rem}
+.side-list{margin-top:1rem;display:grid;gap:.7rem}
+.side-list li{
+  display:flex;gap:.6rem;align-items:flex-start;font-size:.9rem;color:rgba(255,255,255,.9);
+}
+.side-list li::before{
+  content:"✓";color:var(--accent);font-weight:700;flex:none;
+}
+.side-panel .btn{margin-top:1.2rem;background:#fff;color:var(--main-dark)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.3rem;position:relative;overflow:hidden;
+}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  position:absolute;right:1rem;top:.4rem;font-size:2.6rem;font-weight:800;
+  color:#eef4fd;line-height:1;
+}
+.step h3{color:var(--main-dark);margin-bottom:.4rem;position:relative;z-index:1}
+.step p{font-size:.92rem;position:relative;z-index:1}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--main-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";font-size:1.1rem;color:var(--main);transition:transform .25s;flex:none}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+.faq-a p{font-size:.94rem}
+
+/* contact / cta */
+.cta-band{
+  background:linear-gradient(135deg,#11498f,#1c6fd4 60%,#2f86e6);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:flex;flex-wrap:wrap;gap:1.6rem;align-items:center;justify-content:space-between;
+  box-shadow:0 24px 50px rgba(20,60,120,.25);
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:rgba(255,255,255,.88);max-width:48ch}
+.cta-band .btn-primary{background:#fff;color:var(--main-dark);box-shadow:none}
+.cta-band .btn-primary:hover{background:var(--accent);color:#3a2500}
+
+/* footer */
+.site-footer{background:#0e1d33;color:#c3d1e6;padding:clamp(2rem,4vw,3rem) 0 1.2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p,.site-footer li{font-size:.88rem;color:#9fb2ca}
+.site-footer ul{display:grid;gap:.5rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8598b4;
+}
+
+/* toast / top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#12213a;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:20px;z-index:80;
+  width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--main);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(28,111,212,.4);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--main-dark)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(10,22,40,.55);z-index:120;
+  display:none;place-items:center;padding:1.2rem;
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.3);animation:pop .28s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-box h3{color:var(--main-dark);margin-bottom:.6rem}
+.modal-box p{font-size:.92rem;margin-bottom:1rem}
+.modal-box .btn{width:100%;justify-content:center}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .features{grid-template-columns:repeat(2,1fr)}
+  .prose-grid{grid-template-columns:1fr}
+  .side-panel{position:static}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  html{font-size:15px}
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem .8rem 1rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;align-items:stretch;gap:.2rem}
+  .nav a{display:block;padding:.7rem .8rem}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr}
+  .features{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{left:12px;bottom:-10px;font-size:.78rem}
+  .cta-band{flex-direction:column;align-items:flex-start}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="免费高清在线看中文版 首页">
+      <span class="logo-mark">清</span>
+      免费高清在线看中文版
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="打开导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#pick">精选片库</a></li>
+        <li><a href="#why">观看优势</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#news">内容资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <h1>免费高清在线看中文版，把好内容放在手边随时打开</h1>
+        <p class="hero-lead">
+          我们围绕“免费高清在线看中文版”这一核心需求，整理清晰画质、中文字幕齐全、打开即播的在线观影入口。
+          无需注册会员，在手机、平板与电脑上都能获得顺畅的观看体验，片源分类清楚，检索快速，适合日常休闲与周末追剧。
+        </p>
+        <div class="hero-actions">
+          <a href="#pick" class="btn btn-primary">浏览精选片库</a>
+          <a href="#guide" class="btn btn-ghost">查看观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>4K/1080P</strong><span>多档画质可选</span></div>
+          <div class="stat"><strong>0 元</strong><span>全程免会员观看</span></div>
+          <div class="stat"><strong>24 小时</strong><span>片库持续更新</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <img src="https://picsum.photos/seed/hdstream2026/960/600" alt="免费高清在线看中文版的播放界面与中文字幕画面示意" loading="lazy" width="960" height="600">
+        </div>
+        <div class="hero-badge"><span class="pulse"></span>当前在线播放稳定，画质自适应</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pick">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">精选片库</span>
+        <h2>免费高清在线看中文版：按类型挑选你想看的片源</h2>
+        <p>下面这些内容来自我们长期维护的在线片单，覆盖剧情、纪录、动画、综艺等类型。你可以用分类标签快速筛选，也可以直接输入关键词查找，筛选结果会即时反馈。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="剧情">剧情</button>
+        <button class="chip" data-cat="纪录">纪录</button>
+        <button class="chip" data-cat="动画">动画</button>
+        <button class="chip" data-cat="综艺">综艺</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索片名或类型…" aria-label="搜索片源">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="search-tip" id="searchTip" aria-live="polite"></p>
+
+      <div class="grid grid-3" id="cardGrid">
+
+        <article class="card" data-cat="剧情" data-title="长街灯火 中文字幕 剧情">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/lj1/640/360" alt="长街灯火：免费高清在线看中文版剧情片海报" loading="lazy" width="640" height="360">
+            <span class="tag">剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>长街灯火</h3>
+            <p>一部节奏舒缓的城市叙事片，讲述普通人在旧街区里的守望与选择，中文字幕完整，适合安静地看完一整夜。</p>
+            <div class="card-meta">
+              <span>1080P · 中文字幕</span>
+              <div class="card-actions">
+                <button class="mini-btn like-btn" type="button">♥ 喜欢 <b>128</b></button>
+                <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录" data-title="山河纪行 中文字幕 纪录">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/lj2/640/360" alt="山河纪行：高清在线看中文版自然纪录片封面" loading="lazy" width="640" height="360">
+            <span class="tag">纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>山河纪行</h3>
+            <p>以四季为线索记录山川与河流的变化，画面细节丰富。免费高清在线看中文版，字幕与旁白同步，适合全家一起观看。</p>
+            <div class="card-meta">
+              <span>4K · 中文字幕</span>
+              <div class="card-actions">
+                <button class="mini-btn like-btn" type="button">♥ 喜欢 <b>96</b></button>
+                <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动画" data-title="星海小站 中文字幕 动画">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/lj3/640/360" alt="星海小站：免会员高清片源动画电影预览" loading="lazy" width="640" height="360">
+            <span class="tag">动画</span>
+          </div>
+          <div class="card-body">
+            <h3>星海小站</h3>
+            <p>一个关于候车室与远行的温暖动画故事，配乐细腻。全片高清在线看，支持中文字幕一键切换，适合孩子与成年人。</p>
+            <div class="card-meta">
+              <span>1080P · 中文字幕</span>
+              <div class="card-actions">
+                <button class="mini-btn like-btn" type="button">♥ 喜欢 <b>154</b></button>
+                <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="综艺" data-title="城市慢跑 中文字幕 综艺">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/lj4/640/360" alt="城市慢跑：中文版在线观看综艺节目画面" loading="lazy" width="640" height="360">
+            <span class="tag">综艺</span>
+          </div>
+          <div class="card-body">
+            <h3>城市慢跑</h3>
+            <p>用镜头跟着一群普通人跑过清晨的街道，轻松不烧脑。每期二十分钟左右，碎片时间也能流畅在线观看。</p>
+            <div class="card-meta">
+              <span>1080P · 中文字幕</span>
+              <div class="card-actions">
+                <button class="mini-btn like-btn" type="button">♥ 喜欢 <b>73</b></button>
+                <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧情" data-title="白露来信 中文字幕 剧情">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/lj5/640/360" alt="白露来信：免费在线影视剧情片剧照" loading="lazy" width="640" height="360">
+            <span class="tag">剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>白露来信</h3>
+            <p>围绕一叠旧信件展开的亲情故事，情绪克制但有力。画质稳定清晰，中文字幕准确，适合在夜里慢慢欣赏。</p>
+            <div class="card-meta">
+              <span>1080P · 中文字幕</span>
+              <div class="card-actions">
+                <button class="mini-btn like-btn" type="button">♥ 喜欢 <b>112</b></button>
+                <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录" data-title="小馆一日 中文字幕 纪录">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/lj6/640/360" alt="小馆一日：高清在线看中文版美食纪录片封面" loading="lazy" width="640" height="360">
+            <span class="tag">纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>小馆一日</h3>
+            <p>跟随一家小餐馆从备菜到打烊，记录灶台背后的节奏。画面细腻、字幕完整，是免费高清在线看中文版的轻松选择。</p>
+            <div class="card-meta">
+              <span>4K · 中文字幕</span>
+              <div class="card-actions">
+                <button class="mini-btn like-btn" type="button">♥ 喜欢 <b>88</b></button>
+                <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="why" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观看优势</span>
+        <h2>为什么选择这样的高清在线看体验</h2>
+        <p>观看体验的好坏，往往取决于画质、加载速度、字幕完整度与页面干净程度。我们把这几件事做扎实，让你打开页面后不用反复折腾。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico">⚡</div>
+          <h3>打开即播不等待</h3>
+          <p>播放器预加载机制配合自适应码率，网络一般时自动降低清晰度保证连续，网络充足时恢复高清在线看画质。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">🎬</div>
+          <h3>多档清晰度可选</h3>
+          <p>提供 720P、1080P 与 4K 档位，用户可按设备与流量自由切换，手机端也有清晰的默认策略。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">🈶</div>
+          <h3>中文字幕齐全</h3>
+          <p>字幕与对白时间轴逐句校对，支持开关与显示位置调整，让中文版观看体验更自然。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">📱</div>
+          <h3>多端一致体验</h3>
+          <p>页面采用响应式布局，手机、平板、电脑与横屏模式都能正常排布，操作按钮不会挤在一起。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">使用指南</span>
+        <h2>三步完成一次顺畅的中文版在线观看</h2>
+        <p>不需要复杂设置，也不用填写资料。按下面的顺序操作，基本可以覆盖绝大多数观看场景。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选择片源与清晰度</h3>
+          <p>从片库进入，先在页面顶部浏览分类，再根据网络状况选择清晰度。外出使用移动网络时建议先选 720P，回到 Wi-Fi 再切换高清。</p>
+        </div>
+        <div class="step">
+          <h3>开启中文字幕并调节</h3>
+          <p>播放后点击字幕按钮，选择中文轨道。如果字幕与画面有微小偏差，可以在设置里做轻微延迟调整，获得更同步的阅读体验。</p>
+        </div>
+        <div class="step">
+          <h3>收藏与继续观看</h3>
+          <p>看到喜欢的内容点一下收藏，下次可以直接从收藏列表找回。浏览进度会在本地保留，方便按自己的节奏继续看下去。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">内容资讯</span>
+        <h2>关于免费高清在线看中文版的观察与解析</h2>
+        <p>下面几段内容从画质、网络、字幕与使用习惯四个角度展开，帮助你更清楚地理解“高清在线看”这件事到底看什么。</p>
+      </div>
+
+      <div class="prose-grid">
+        <div>
+          <div class="article-block">
+            <h3>清晰度不是越高越好，合适才最重要</h3>
+            <p>
+              很多人在搜索免费高清在线看中文版时，第一反应是直接看最高清晰度。但在实际使用中，码率与设备屏幕尺寸、网络带宽需要匹配。手机小屏上，1080P 与 4K 的观感差异有限，却会明显增加缓冲概率；而在大尺寸显示器上，高码率片源带来的细节差距就很容易被看见。
+            </p>
+            <p>
+              因此更稳妥的做法，是让播放器根据当前带宽给出建议档位，再保留手动切换入口。这样既不会因为默认档位过高而频繁转圈，也不会让画质长期停留在偏低水平。
+            </p>
+          </div>
+          <div class="article-block">
+            <h3>中文字幕的完整度决定观看的舒适度</h3>
+            <p>
+              对中文观众来说，字幕不是一个附加选项，而是内容理解的一部分。好的字幕需要做到三点：时间轴准确、语序符合中文习惯、专有名词前后一致。免费高清在线看中文版之所以被反复提及，很大一部分原因正是观众希望在没有语言障碍的前提下欣赏完整内容。
+            </p>
+            <p>
+              在我们整理的片源里，字幕文件会与画面多次比对，避免出现台词已结束而字幕仍停留的情况，也会统一人名与术语的译法，减少来回切换带来的分心。
+            </p>
+          </div>
+          <div class="article-block">
+            <h3>页面干净，观看才会更专注</h3>
+            <p>
+              在线观看时最影响心情的，往往不是画质，而是密集的弹窗与误触的按钮。一个合格的观看环境应该把主要内容放在视觉中心，把次要操作收进层级之中，让观众不必反复寻找关闭按钮。
+            </p>
+            <p>
+              这也是我们在设计整页结构时的原则：分类清晰、操作简单、状态可见。点击之后一定有反馈，喜欢与收藏都有明显变化，这样用户才知道自己的动作被页面接收了。
+            </p>
+          </div>
+          <div class="article-block">
+            <h3>碎片时间里的观看习惯正在改变</h3>
+            <p>
+              随着通勤和休息时间的碎片化，二十分钟以内的内容越来越受欢迎。综艺、纪录短片与动画短片因为节奏紧凑、随时可以暂停，成为很多人打开页面的第一选择。对于这类内容，加载速度比极致画质更关键。
+            </p>
+            <p>
+              所以我们会把短内容的预加载做得更积极，并在移动端默认压缩首屏资源，让用户点开之后尽快看到画面。看起来是细节，实际决定了留存。
+            </p>
+          </div>
+        </div>
+
+        <aside class="side-panel">
+          <h3>观看小贴士</h3>
+          <p>这些细节能让你的在线观看更加舒服，也更容易找到想看的片源。</p>
+          <ul class="side-list">
+            <li>优先使用 Wi-Fi 观看 1080P 以上画质</li>
+            <li>横屏播放可以获得更宽的视野</li>
+            <li>收藏喜欢的片源，便于下次快速找回</li>
+            <li>网络波动时先切到低清晰度保持连续</li>
+            <li>使用页面搜索框可按片名与类型快速定位</li>
+          </ul>
+          <a href="#pick" class="btn btn-primary">回到精选片库</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于免费高清在线看中文版的常见疑问</h2>
+        <p>把观众最常问的几件事集中回答，点击问题即可展开查看。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">在线观看需要注册账号吗？</button>
+          <div class="faq-a"><p>不需要。页面不设置强制登录环节，打开后即可浏览片库与观看内容，收藏与点赞等状态会保存在本地，换设备时不会自动同步。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">为什么有时候画面会模糊几秒？</button>
+          <div class="faq-a"><p>这通常是播放器在网络波动时自动降低码率造成的缓冲现象，一般几秒后会恢复。若长时间模糊，可以手动切换到较低的清晰度档位，保证播放连续。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">中文字幕可以关闭或调整位置吗？</button>
+          <div class="faq-a"><p>可以。播放界面提供字幕开关与显示设置，也可以对字幕做轻微延迟校正，避免与画面出现错位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">手机上观看会不会消耗很多流量？</button>
+          <div class="faq-a"><p>清晰度越高流量消耗越大。移动网络环境下建议选择 720P，或者开启页面内的省流提示，回到 Wi-Fi 后再切换高清画质。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">片库更新频率是怎样的？</button>
+          <div class="faq-a"><p>片单会持续补充，通常按周更新分类与推荐位，热门类型会优先整理。你也可以通过顶部搜索框直接查找具体片名。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>现在就去片库挑一部，开始你的高清观看时光</h2>
+          <p>无需下载、无需注册，打开页面即可享受免费高清在线看中文版的顺畅体验，手机与电脑都适配。</p>
+        </div>
+        <a href="#pick" class="btn btn-primary">进入精选片库</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>免费高清在线看中文版</h4>
+        <p>专注提供清晰画质、字幕完整、打开即播的中文版在线观看体验，让每一次打开都有内容可看。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#pick">精选片库</a></li>
+          <li><a href="#why">观看优势</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#pick">剧情片源</a></li>
+          <li><a href="#pick">纪录内容</a></li>
+          <li><a href="#pick">动画短片</a></li>
+          <li><a href="#pick">轻松综艺</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <ul>
+          <li>建议使用 Wi-Fi 观看高清内容</li>
+          <li>横屏观看体验更佳</li>
+          <li>可随时收藏喜欢的片源</li>
+          <li>网络波动会自动适配画质</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 免费高清在线看中文版 保留所有权利</span>
+      <span>页面内容仅作观看体验展示与说明</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">观看提示</h3>
+    <p id="modalText"></p>
+    <button class="btn btn-primary" id="modalClose" type="button">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  document.querySelectorAll('.nav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      document.querySelectorAll('.nav a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 模态框 */
+  var modal = document.getElementById('modal');
+  var modalText = document.getElementById('modalText');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, text){
+    document.getElementById('modalTitle').textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('show');
+  }
+  modalClose.addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('show'); });
+
+  /* 分类筛选 + 搜索 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchTip = document.getElementById('searchTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var matchCat = (currentCat === 'all' || cat === currentCat);
+      var matchKw = (!kw || title.indexOf(kw) > -1);
+      if(matchCat && matchKw){
+        card.style.display = '';
+        shown++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    if(kw){
+      searchTip.textContent = shown > 0 ? '找到 ' + shown + ' 部与“' + searchInput.value.trim() + '”相关的内容' : '没有找到匹配的片源，试试更换关键词或切换分类';
+    } else {
+      searchTip.textContent = '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim()){
+      showToast('筛选结果已更新');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = n - 1;
+      } else {
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+        showToast('已加入喜欢');
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏，下次可快速找回');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(x){ x.classList.remove('open'); });
+      if(!isOpen) item.classList.add('open');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "免费高清在线看中文版",
+  "alternateName": "免会员高清片源在线观看",
+  "url": "https://www.gkzxf.com/",
+  "description": "免费高清在线看中文版，汇集免会员高清片源与中文字幕影视内容，支持多端流畅在线观看。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.gkzxf.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "免费高清在线看中文版",
+    "url": "https://www.gkzxf.com/"
+  }
+}
+</script>
+</body>
+</html>
